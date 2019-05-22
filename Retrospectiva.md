@@ -1,4 +1,4 @@
 # Retrospectiva
 #### Aqui podemos ver la retrospectiva de nuestro Sprint 1.
-![](https://scontent.ftij3-1.fna.fbcdn.net/v/t1.15752-9/60711010_289193035299459_364165140246953984_n.png?_nc_cat=109&_nc_eui2=AeFwiU5ZpOce4tOeKNAomplJHrEPncGIXc95juAf-Bn_zPEddSIgQFDQXfo_mi95nvDmnGfIHzO2WEq2adWtmhn9dwUnTJREQP9hevK8D8amuDnpspkXASA-zgLQv4ZqV6U&_nc_ht=scontent.ftij3-1.fna&oh=17dc72e00083540b290c9c8c78d00cb7&oe=5D56DDF7)
+![](https://scontent.ftij3-1.fna.fbcdn.net/v/t1.15752-9/60604522_836599083364068_4421574148677959680_n.png?_nc_cat=105&_nc_eui2=AeG73mUCxvWIDRxReYzFygFjkduRidSvMuJWdILTBzIA9hAE-WWyyZJhjk3q4LigAQoPuY3sPSxvl9AvsQllwsugmC39_MzS7Y8nu9SRTuWDDGizIrfvqxA1PeAxyzMMqtw&_nc_ht=scontent.ftij3-1.fna&oh=5ee40002cbc617de1d38e03d0c93b673&oe=5D584AB9)
 
