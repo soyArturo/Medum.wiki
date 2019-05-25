@@ -8,4 +8,3 @@ Welcome to the Medum wiki!
 
 #Historia de usuarios
 
-[HU1 LOGIN] 
