@@ -7,7 +7,7 @@
 
 ## Integrantes
 * Perez Bernal Arturo
-* Urtiz Morales Ivan
+* Urtiz Morales Javier Ivan
 * Valadez Gascon Rafael
 * Barraza Olivares Oscar Rodolfo
 * Vilagomez Dominguez Marcos Eduardo
