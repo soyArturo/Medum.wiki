@@ -2,7 +2,7 @@
 
 Yo como dueño o interesado en rentar una propiedad deseo iniciar sesión mediante mi numero de teléfono.
 
-    Criterios de Aceptación:
+# Criterios de Aceptación:
 
     Dado que el usuario desea iniciar sesión con su numero teléfono deberá ingresar numero para iniciar
 
