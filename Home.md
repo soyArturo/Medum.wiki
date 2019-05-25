@@ -4,6 +4,7 @@
 
 ## Historias de usuario
 * [HU-1 Login](https://github.com/PerezArturo/Medum/wiki/HU1-LOGIN)
+* [HU 1 Autentificación](https://github.com/PerezArturo/Medum/wiki/HU-1---Autentificaci%C3%B3n)
 
 ## Integrantes
 * Perez Bernal Arturo
