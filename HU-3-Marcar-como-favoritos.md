@@ -1,6 +1,7 @@
 # Descripción.
 Yo como persona que busca una propiedad para rentar deseo poder marcar propiedades como favoritas
--Criterios de aceptación.
+
+# Criterios de aceptación.
 
 1.Dado que un usuario desee guardar una publicación de una propiedad deberá poder hacerlo.
 
