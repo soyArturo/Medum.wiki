@@ -1,6 +1,11 @@
 # Proyecto: Medum
 
 # Objetivo:
+El proyecto deberá agilizar el negocio de bienes de raíces, al proporcionar una herramienta a los usuarios con la cual podrán ahorrar tiempo en el momento de buscar una propiedad.
+Lograr ser de utilidad para los usuarios que desean buscar u ofrecer una propiedad en renta. 
+Lograr aumentar la efectividad en la busque y publicación de inmuebles sin terceros.
+Se logrará implementar la utilización de filtros, geolocalización y conexión con la base de datos. 
+
 
 ## Historias de usuario
 
