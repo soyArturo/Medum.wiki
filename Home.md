@@ -3,8 +3,21 @@
 # Objetivo:
 
 ## Historias de usuario
-* [HU-1 Login](https://github.com/PerezArturo/Medum/wiki/HU1-LOGIN)
+
 * [HU 1 Autentificación](https://github.com/PerezArturo/Medum/wiki/HU-1---Autentificaci%C3%B3n)
+* [HU 2 Publicar inmuebles](https://github.com/PerezArturo/Medum/wiki/HU-2---Publicar-inmuebles)
+* [HU 3 Marcar como favoritos](https://github.com/PerezArturo/Medum/wiki/HU-3-Marcar-como-favoritos)
+* [HU 4 Visualizar propiedades](https://github.com/PerezArturo/Medum/wiki/HU-4---Visualizar-propiedades)
+* [HU 5 Ubicación](https://github.com/PerezArturo/Medum/wiki/HU-5---Ubicaci%C3%B3n)
+* [HU 6 Busqueda](https://github.com/PerezArturo/Medum/wiki/HU-6---Busqueda)
+* [HU 7 Calificación](https://github.com/PerezArturo/Medum/wiki/HU-7---Calificaci%C3%B3n)
+* [HU 8 Contacto](https://github.com/PerezArturo/Medum/wiki/HU-8---Contacto)
+* [HU 9 I1 Estudiar SQLite](https://github.com/PerezArturo/Medum/wiki/HU-9---I1-Estudiar-SQLite)
+* [HU 10 Verificar numero de telefono](https://github.com/PerezArturo/Medum/wiki/HU-10---Verificar-numero-de-telefono)
+* [HU 11 Acomodo de publicaciones](https://github.com/PerezArturo/Medum/wiki/HU-11---Acomodo-de-publicaciones)
+* [HU 12 Actualizar datos de usuario](https://github.com/PerezArturo/Medum/wiki/HU-12---Actualizar-datos-de-usuario)
+
+
 
 ## Integrantes
 * Perez Bernal Arturo
